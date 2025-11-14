@@ -1,0 +1,290 @@
+/* Importa uma fonte limpa do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* --- VARIÁVEIS DE COR --- */
+:root {
+  --primary-color: #249689;
+  --white-color: #ffffff;
+  --dark-text-color: #333;
+  --light-text-color: #555;
+  --section-light-bg: #f4f4f4;
+  --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.05);
+  --shadow-dark: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- RESET GLOBAL E FONTES --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Roboto', 'Arial', sans-serif;
+  color: var(--dark-text-color);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* --- HEADER E NAVEGAÇÃO --- */
+.header {
+  background-color: var(--white-color);
+  box-shadow: var(--shadow-dark);
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.header nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.header nav ul li {
+  margin-left: 1.5rem;
+}
+
+.header nav ul li a {
+  text-decoration: none;
+  color: var(--light-text-color);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.header nav ul li a:hover {
+  color: var(--primary-color);
+}
+
+/* --- ESTILOS DE SEÇÃO GERAL --- */
+.section {
+  padding: 4rem 0;
+}
+
+.section-light {
+  background-color: var(--section-light-bg);
+}
+
+h2 {
+  font-size: 2.2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+p {
+  font-size: 1rem;
+  color: var(--light-text-color);
+  margin-bottom: 1rem;
+  max-width: 700px; /* Melhora a legibilidade */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* --- SEÇÃO HERO (HOME) --- */
+.hero {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero .subtitle {
+  font-size: 1.3rem;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  color: var(--white-color);
+  opacity: 0.9;
+}
+
+.hero p {
+  color: var(--white-color);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--white-color);
+  color: var(--primary-color);
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.btn-primary:hover {
+  background-color: var(--section-light-bg);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-dark);
+}
+
+/* --- SEÇÃO SOLUÇÃO (TECH STACK) --- */
+.tech-stack {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.tech-stack span {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* --- SEÇÃO FUNCIONALIDADES --- */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature-card {
+  background-color: var(--white-color);
+  border: 1px solid #eee;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow-light);
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.feature-card ul {
+  list-style: none;
+}
+
+.feature-card ul li {
+  font-size: 1rem;
+  color: var(--light-text-color);
+  margin-bottom: 0.75rem;
+  position: relative;
+  padding-left: 1.8rem;
+}
+
+/* Adiciona um "check" verde */
+.feature-card ul li::before {
+  content: '✓';
+  color: var(--primary-color);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* --- SEÇÃO EQUIPE --- */
+.team-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.team-list li {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark-text-color);
+}
+
+.university {
+  font-style: italic;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* --- FOOTER --- */
+.footer {
+  background-color: var(--dark-text-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.footer p {
+  color: var(--white-color);
+  opacity: 0.8;
+  margin: 0;
+}
+
+/* --- RESPONSIVIDADE (MOBILE) --- */
+@media (max-width: 768px) {
+  .header .container {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    margin-top: 1rem;
+  }
+
+  .header nav ul li {
+    margin-left: 0;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
